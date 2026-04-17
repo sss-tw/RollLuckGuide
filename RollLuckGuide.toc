@@ -1,0 +1,15 @@
+## Interface: 11200
+## Title: RollLuckGuide
+## Title-zhCN: |CFF33AAFF[趣味]|roll点运气指南
+## Notes: Quick luck simulator that rolls many times for statistics.
+## Notes-zhCN: 一键模拟roll 10000次，查看平均值和波动，评估运气。
+## Notes-zhCN: 用法1：/rollluck [阈值] [连续次数]
+## Notes-zhCN: 例如：/rollluck 60 3 表示连续3组平均值≥60时停止（默认55 2）
+## Notes-zhCN: 每100次会显示一次统计，如果运气好会自动停止并显示祝福语。
+## Notes-zhCN: 用法2：/rollup [点数] [连续次数] - 一次一次roll最多500次，连续超过点数指定次数就停止
+## Notes-zhCN: 用法3：/rolldown [点数] [连续次数] - 一次一次roll最多500次，连续低于点数指定次数就停止
+## Author: 旧德二世 卡拉赞
+## Version: 0.1.1
+
+RollLuckGuide.lua
+
